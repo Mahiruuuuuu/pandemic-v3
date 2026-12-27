@@ -1,0 +1,30 @@
+{
+  "structures": [
+    {
+      "structure": "pandemic:haunted_church",
+      "weight": 2
+    },
+    {
+      "structure": "pandemic:supply_drop",
+      "weight": 3
+    },
+    {
+      "structure": "pandemic:abandoned_train",
+      "weight": 2
+    },
+    {
+      "structure": "pandemic:wind_village",
+      "weight": 2
+    },
+    {
+      "structure": "pandemic:military_base",
+      "weight": 2
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 20,
+    "separation": 10,
+    "salt": 40117733
+  }
+}

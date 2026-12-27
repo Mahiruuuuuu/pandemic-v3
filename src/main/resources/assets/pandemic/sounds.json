@@ -1,0 +1,46 @@
+{
+  "groan": {
+    "sounds": [
+      "pandemic:groan1",
+      "pandemic:groan2",
+      "pandemic:groan3",
+      "pandemic:groan4"
+    ]
+  },
+  "shriek": {
+    "sounds": [
+      "pandemic:shriek1",
+      "pandemic:shriek2",
+      "pandemic:shriek3"
+    ]
+  },
+  "bite": {
+    "sounds": [
+      "pandemic:bite1",
+      "pandemic:bite2",
+      "pandemic:bite3"
+    ]
+  },
+  "die": {
+    "sounds": [
+      "pandemic:die1",
+      "pandemic:die2"
+    ]
+  },
+  "siren": {
+    "sounds": [
+      "pandemic:siren"
+    ]
+  },
+  "bloodnight": {
+    "sounds": [
+      "pandemic:bloodnight"
+    ]
+  },
+  "hurt": {
+    "sounds": [
+      "pandemic:hurt1",
+      "pandemic:hurt2"
+    ]
+  }
+}
